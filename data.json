@@ -1,0 +1,25 @@
+{
+  "secret": "4f8a31b4ebb110e2e543460399d337cefa3cf376366eefe485d60116b2246070",
+  "user": {
+    "name": "admin",
+    "salt": "4b90c814cca9bceb99f210a8d9c987e4",
+    "hash": "f1801c7b17a698ea41230e12b2047892605d8827efa61a65a8c14aa69e3e139304580249f3c55fd17ff3011be5326a8caf905d2801a2d39dc30ac4e1f95a023b"
+  },
+  "content": null,
+  "messages": [
+    {
+      "id": "7bd2c147-f607-4862-b7e7-a3c01ec80008",
+      "name": "W",
+      "email": "w@x.com",
+      "message": "ping",
+      "at": "2026-12-09T13:34:10.086Z"
+    },
+    {
+      "id": "25b659f6-86b7-4474-a03f-9c2dc5789ab6",
+      "name": "QA",
+      "email": "qa@x.com",
+      "message": "test",
+      "at": "2026-12-09T13:33:22.911Z"
+    }
+  ]
+}
